@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>portfolio</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+    <section style="min-height:100vh"><!--outline section-->
+        <nav class="navbar bg-dark text-white p-3 w-100"><!--navigation bar-->
+            <h1>Portfolio</h1>
+            <input type="checkbox" class="d-none" id="abc"><!--dummy checkbox to toggle navigation-->
+            <label for="abc"><i class="fa-solid fa-bars d-lg-none"></i>
+            </label><!--menu icon inside label to link icon with that dummy checkbox-->
+            <!--navigation bar items-->
+            <div class="d-xl-flex       
+            d-lg-flex 
+            justify-content-lg-between 
+            justify-content-center 
+            align-items-lg-center
+            align-items-center 
+            d-flex
+            flex-column
+            flex-lg-row
+            flex-xl-rowac
+            justify-content-xl-between 
+            bg-dark 
+            navigation">
+                <a style="text-decoration: none;color:aliceblue" href="#Home"><span>Home</span></a>
+                <a style="text-decoration: none;color:aliceblue" href="#About"><span>About Me</span></a>
+                <a style="text-decoration: none;color:aliceblue" href="#Skill"><span>Skills</span></a>
+                <a style="text-decoration: none;color:aliceblue" href="#Project"><span>Projects</span></a>
+                <a style="text-decoration: none;color:aliceblue" href="#Education"><span>Education</span></a>
+                <button href="#contact"
+                      class="btn btn-lg rounded-pill d-xl-block d-block d-lg-block bg-secondary text-white">Contact</button>
+            </div>
+        </nav>
+        <div id="Home" style="min-height: 100vh;" class="home  
+        bg-dark
+        text-light
+        d-flex 
+        flex-wrap-reverse
+        justify-content-around 
+        align-items-center">
+            <div style="width:40%;min-height: 100vh;" class="d-flex
+            flex-column
+            justify-content-center
+            align-items-start">
+                <h1>I am Maddy</h1>
+                <p class="" style="width:80%">I help businesses and individuals bring their ideas to life by building
+                    complete, high-performing web solutions. From designing smooth user experiences to developing secure
+                    and scalable back-end systems, I deliver projects that meet your goals and exceed expectations.
+                    Whether it’s a website, web app, or custom software, I ensure your vision is turned into reality
+                    with precision and care.</p>
+                <label for="contact">
+                    <h1 style="width: 140px;overflow: hidden;" class="btn btn-lg rounded-pill d-flex justify-content-center align-items-center gap-2 bg-info text-white">
+                        <input type="checkbox" id="contact" hidden>
+                        <span>Contact</span>
+                        <i class="fa-solid fa-arrow-right rounded-circle bg-light text-info"></i>
+                    </h1>
+                </label> <!--button close-->
+            </div>
+            <img src="./profile.png" alt="picture" class="img" style="width:400px;height:400px;">
+        </div>
+        <!--about page satart-->
+        <div id="About" class="about
+        bg-dark
+        text-light
+        d-flex
+        ">
+                <h1 class="align-self-start position-absolute">About</h1>
+            <div class="cube
+        bg-dark
+        ">
+                <!--div containing cube-->
+                <div class="cube1">
+                <div class="front face d-flex justify-content-center align-items-center">
+                    <img class="img-fluid h-50 w-50" src="./profile.png" alt="profile pic">
+                </div>
+                <div class="back face d-flex justify-content-center align-items-center">
+                    <img class="img-fluid h-50 w-50" src="./profile.png" alt="profile pic">
+
+                </div>
+                <div class="right face d-flex justify-content-center align-items-center">
+                    <img class="img-fluid h-50 w-50" src="./profile.png" alt="profile pic">
+
+                </div>
+                <div class="left face d-flex justify-content-center align-items-center">
+                    <img class="img-fluid h-50 w-50" src="./profile.png" alt="profile pic">
+                </div>
+                <div class="top face d-flex justify-content-center align-items-center">
+                    <img class="img-fluid h-50 w-50" src="./profile.png" alt="profile pic">
+                </div>
+                <div class="end face d-flex justify-content-center align-items-center">
+                    <img class="img-fluid h-50 w-50" src="./profile.png" alt="profile pic">
+                </div>
+                </div>
+                <img class="img" width=90px height=90px; src="./palindrome.png" alt="">
+                <img class="img" width=90px height=90px; src="./palindrome.png" alt="">
+            </div>
+            <!--cube div ends-->
+            <!--about section content-->
+            <div class="d-flex  align-items-center justify-content-center">
+                <p>
+                    <sup><i class="fa-solid fa-quote-left"></i></sup>
+                    As a passionate full stack developer, I specialize in building robust, scalable web applications from concept to deployment. With expertise in both front-end and back-end technologies, I create seamless user experiences and efficient server-side solutions. My approach combines creative problem-solving, clean code practices, and a commitment to delivering reliable, high-quality products that help businesses grow and succeed.
+                    <sub><i class="fa-solid fa-quote-right"></i></sub>
+                </p>
+            </div>
+        </div>
+        <!--about section ends-->
+        <!--skills section starts-->
+        <div id="Skill" style="min-height: 100vh;" class=" d-flex flex-column skills gap-5 text-light bg-dark align-items-center">
+            <h1>Skills</h1>
+            <!--skill card container-->
+            <div style="width:80%;min-height: 100vh;"
+                class="rounded gap-5 skilld  h-100">
+                <!--card container containing 3 cards-->
+        <!--html--> <div class="skill1 border border-light bg-dark border-2 justify-content-center align-items-center d-flex flex-column">
+                    <h2 class="bg-secondary align-self-end position-relative"></h2><!--box edge-->
+                        <img src="./html.png" alt="html">
+                        <h1 class="bg-dark">1</h1>
+                        <div class="dot1"></div>
+                        <div class="bg-dark"></div>
+                    <button style="top:40px" class="btn-lg rounded-pill position-relative"> <i class="fa-regular fa-moon"></i><span>HTML</span></button>
+                    </div>
+        <!--css-->  <div
+                        class="skill2 bg-dark border border-light border-2 justify-content-center align-items-center d-flex flex-column">
+                    <h2 class="bg-secondary align-self-end position-relative"></h2><!--box edge-->
+                        <img src="./css.png" alt="css">
+                        <h1 class="bg-dark">2</h1>
+                        <div class="dot2"></div>
+                        <div class="bg-dark"></div>
+                    <button style="top:40px" class="btn-lg rounded-pill position-relative"> <i class="fa-regular fa-moon"></i> <span>CSS</span></button>
+                    </div>
+        <!--java script-->  <div class="skill3 bg-dark border border-2 border-light justify-content-center align-items-center d-flex flex-column">
+                    <h2 class="bg-secondary align-self-end position-relative"></h2><!--box edge-->
+                        <img src="./java script.png" alt="javascript">
+                        <h1 class="bg-dark">3</h1>
+                        <div class="dot3"></div>
+                        <div class="bg-dark"></div>
+                    <button style="top:40px" class="btn-lg rounded-pill position-relative"> <i class="fa-regular fa-moon"></i> <span>JAVA SCRIPT</span></button>
+                    </div>
+                <!--card container containing 3 cards-->
+                 <!--react-->   <div class="skill1 bg-dark border border-2 border-light justify-content-center align-items-center d-flex flex-column position-relative">
+                    <h2 class="bg-secondary align-self-end position-relative"></h2><!--box edge-->
+                        <img src="./react js.png" alt="react">
+                        <h1 class="fourthskill bg-dark">4</h1>
+                        <div class="dot4"></div>
+                        <div class="bg-dark"></div>
+                    <button style="top:40px" class="btn-lg rounded-pill position-relative"> <i class="fa-regular fa-moon"></i> <span>REACT JS</span></button>
+                    </div>
+        <!--node-->       <div
+                        class="skill2 bg-dark border border-2 border-light  justify-content-center align-items-center d-flex flex-column">
+                    <h2 class="bg-secondary align-self-end position-relative"></h2><!--box edge-->
+                        <img src="./node js.png" alt="nodejs">
+                        <h1 class="bg-dark">5</h1>
+                        <div class="dot5"></div>
+                        <div class="bg-dark"></div>
+                    <button style="top:40px" class="btn-lg rounded-pill position-relative"> <i class="fa-regular fa-moon"></i> <span>NODE JS</span></button>
+                    </div>
+        <!--mongo db-->            <div class="skill3 bg-dark border border-2 border-light justify-content-center align-items-center d-flex flex-column">
+                    <h2 class="bg-secondary align-self-end position-relative"></h2><!--box edge-->
+                        <img src="./Mongo db.png" alt="mongodb">
+                        <h1 class="bg-dark">6</h1>
+                        <div class="dot6"></div>
+                        <div class="bg-dark"></div>
+                    <button style="top:40px" class="btn-lg rounded-pill position-relative"> <i class="fa-regular fa-moon"></i> <span>MONGO DB</span></button>
+                    </div>
+            </div>
+        </div><!--skills section end-->
+        <!-- project starts -->
+        <aside class="Project" id="Project">
+
+        <div class="full">
+            <div class="full-box">
+                <div class="F-box bx">
+                    <img src="./project.jpg" alt="">
+                    <div class="sec-box bx">
+                        <h1>Project 1</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="sub-cont">
+                <h1>Project-1</h1>
+                <h2>COLLEGE WEBSITE</h2>
+                <p>This project is a fully functional college website designed to provide information and resources to
+                    students, faculty, and visitors. The website aims to improve communication,
+                    streamline access to academic resources, and present the college's offerings in a professional and
+                    user-friendly manner.</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="full">
+            <div class="full-box">
+                <div class="F-box bx">
+                    <img src="./project.jpg" alt="">
+                    <div class="sec-box bx">
+                        <h1>Project-2</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="sub-cont">
+                <h1>Project-2</h1>
+                <h2>MEAT WEBSITE</h2>
+                <p>This project is a meat website designed to showcase and sell a variety of fresh and high-quality meat
+                    products. It includes sections like Product Listings, Categories (chicken, beef, mutton, etc.),
+                    Pricing, Customer Reviews, and an Online Order System.</p>
+            </div>
+
+        </div>
+        </div>
+
+        <div class="full">
+            <div class="full-box">
+                <div class="F-box bx">
+                    <img src="./project.jpg" alt="">
+                    <div class="sec-box bx">
+                        <h1>Project 3</h1>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sub-cont">
+                <h1>Project-3</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo reiciendis libero excepturi,
+                    voluptatibus, numquam soluta sapiente harum itaque aliquid sint esse expedita labore praesentium
+                    quibusdam.</p>
+            </div>
+        </div>
+        </div>
+
+
+    </aside>
+        <!-- project ends -->
+        <!-----------------------------eduction----------------->
+        <div class="Education" id="Education">
+    <div class="content">
+    <div>
+      <div class="circle" style="--percent: 80%;">
+        <span>80%</span>
+      </div>
+      <div class="label">10th</div>
+    </div>
+
+    <div>
+      <div class="circle" style="--percent: 60%;">
+        <span>60%</span>
+      </div>
+      <div class="label">12th</div>
+    </div>
+
+    <div>
+      <div class="circle" style="--percent: 90%;">
+        <span>90%</span>
+      </div>
+      <div class="label">College</div>
+    </div>
+  </div>
+  </div>
+         <!--contact starts-->
+        <div id="contact" style="min-height: 100vh;width:100%;gap:20px" class="contact text-light d-flex flex-column justify-content-center align-items-center">
+            <h1>Contact</h1>
+            <div style="gap:50px" class=" firsti d-flex justify-content-center align-items-center flex-wrap">
+                <div class="iconout">
+                    <div class="iconin">
+                       <a href="https://in.linkedin.com/"><i class="fa-brands fa-square-linkedin"></i></a>
+                        <img height=40px width=92px src="./hand1.png" alt="">
+                    </div>
+                </div>
+                <div class="iconout">
+                    <div class="iconin">
+                        <a href="https://github.com/login"><i class="fa-brands fa-github"></i></a>
+                        <img height=40px width=92px src="./hand2.png" alt="">
+                    </div>
+                </div>
+                <div class="iconout">
+                    <div class="iconin">
+                        <a href="https://x.com/"><i class="fa-brands fa-x-twitter"></i></a>
+                        <img height=40px width=92px src="./hand3.png" alt="">
+
+                    </div>
+                </div>
+            </div>
+            <div style="gap:50px" class=" secondi justify-content-center align-items-center d-flex flex-wrap">
+                <div class="iconout">
+                    <div class="iconin">
+                        <a href="madhavannarasimman28@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                        <img height=40px width=92px src="./hand4.png" alt="">
+
+                    </div>
+                </div>
+                <div class="iconout">
+                    <div class="iconin">
+                        <a href="https://www.instagram.com/"><i class="fa-brands fa-square-instagram"></i></a>
+                        <img height=40px width=92px src="./hand5.png" alt="">
+
+                    </div>
+                </div>
+                <div class="iconout">
+                    <div class="iconin">
+                       <a href="https://www.facebook.com/"> <i class="fa-brands fa-facebook"></i></a>
+                        <img height=40px width=92px src="./hand1.png" alt="">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--contact ends-->
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
